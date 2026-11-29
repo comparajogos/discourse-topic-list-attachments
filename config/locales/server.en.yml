@@ -1,0 +1,4 @@
+en:
+  site_settings:
+    topic_list_attachments_enabled: "Add the first post's file attachments to topic list items for topics with the tags below."
+    topic_list_attachments_tags: "Topics with any of these tags get their first post's file attachments (not images) in topic lists."

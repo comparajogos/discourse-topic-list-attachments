@@ -1,0 +1,6 @@
+discourse_topic_list_attachments:
+  topic_list_attachments_enabled:
+    default: false
+  topic_list_attachments_tags:
+    type: tag_list
+    default: "file"
